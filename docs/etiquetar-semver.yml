@@ -1,0 +1,60 @@
+# This file centralizes the configuration used by etiquetar-semver
+#
+# The configuration is divided into two main sections:
+#
+# - version: Defines how versions are formatted and represented.
+#   These settings are consumed by the versioning engine.
+#
+# - workflow: Defines how the automation interprets labels,
+#   decides when a release should be created, and applies its policies.
+#
+# The workflow is responsible for interpreting events and
+# configuration. The versioning engine is responsible for calculating
+# and formatting the resulting version.
+
+version:
+  # Character used to separate numeric version components.
+  #
+  # Example:
+  #   separator: "."
+  #   Result: 1.2.3
+  #
+  # This setting affects the formatting of the version, not the
+  # rules used to determine whether a major, minor, or patch update
+  # should happen.
+  separator: "."
+
+  # Prerelease identifiers and their respective suffixes.
+  #
+  # These values define how prerelease versions are represented.
+  #
+  # The resulting version combines the regular version with the
+  # selected prerelease suffix.
+  #
+  # Examples:
+  #   1.2.3-alpha.1
+  #   1.2.3-beta.1
+  #   1.2.3-rc.1
+  #
+  # {cod} represents the prerelease counter placeholder.
+  # Its actual value is provided by the versioning engine.
+  release:
+    alpha: "-alpha.{cod}"
+    beta: "-beta.{cod}"
+    rc: "-rc.{cod}"
+
+  # Controls which zero-valued version components should be hidden.
+  #
+  # Components are evaluated from right to left.
+  #
+  # - patch: Hides the patch component when its value is zero.
+  #   Example: 1.2.0 becomes 1.2
+  #
+  # - minor: Hides both minor and patch components when their
+  #   values are zero.
+  #   Example: 1.0.0 becomes 1
+  #
+  # A component is only hidden when the required components
+  # to its right are also zero.
+  hide:
+    - patch

@@ -8,9 +8,9 @@ The project aims to provide a consistent and configurable approach to [Semantic 
 
 The project initially focuses on two main components:
 
-1. **[Version Management — `@etiquetar/etiquetar-semver`](https://github.com/etiquetar/etiquetar-semver):** a configurable CLI for reading, formatting and bumping semantic versions, with optional YAML, JSON or TOML configuration files. Its configuration lives in the [etiquetar-semver repository](https://github.com/etiquetar/etiquetar-semver/blob/main/docs/etiquetar-semver.yml).
+1. **[Label-Based Versioning — `@etiquetar/etiquetar`](https://github.com/etiquetar/etiquetar):** a tool for reading labels assigned to Pull Requests and Issues, using them to determine the appropriate version increment and automate repository versioning. Its configuration lives in the [etiquetar repository](https://github.com/etiquetar/etiquetar/blob/main/docs/etiquetar.yml).
 
-2. **[Label-Based Versioning](../docs/etiquetar.yml):** A tool for reading labels assigned to Pull Requests and Issues, using them to determine the appropriate version increment and automate repository versioning.
+2. **[Version Management — `@etiquetar/etiquetar-semver`](https://github.com/etiquetar/etiquetar-semver):** a configurable CLI for reading, formatting and bumping semantic versions, with optional YAML, JSON or TOML configuration files. Its configuration lives in the [etiquetar-semver repository](https://github.com/etiquetar/etiquetar-semver/blob/main/docs/etiquetar-semver.yml).
 
 **GitHub is the project's initial target platform.** However, the project is designed with the possibility of expanding its integrations to other platforms, such as Bitbucket and GitLab, in the future.
 

@@ -8,7 +8,7 @@ The project aims to provide a consistent and configurable approach to [Semantic 
 
 The project initially focuses on two main components:
 
-1. **[Version Management](../docs/etiquetar-semver.yml):** A tool for parsing, validating, formatting, and updating semantic versions, allowing independent control over the `MAJOR`, `MINOR`, and `PATCH` components.
+1. **[Version Management — `@etiquetar/etiquetar-semver`](https://github.com/etiquetar/etiquetar-semver):** a configurable CLI for reading, formatting and bumping semantic versions, with optional YAML, JSON or TOML configuration files. Its configuration lives in the [etiquetar-semver repository](https://github.com/etiquetar/etiquetar-semver/blob/main/docs/etiquetar-semver.yml).
 
 2. **[Label-Based Versioning](../docs/etiquetar.yml):** A tool for reading labels assigned to Pull Requests and Issues, using them to determine the appropriate version increment and automate repository versioning.
 
